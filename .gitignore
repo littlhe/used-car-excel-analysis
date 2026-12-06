@@ -1,0 +1,21 @@
+# Temporary Office files
+~$*
+*.tmp
+*.bak
+
+# Local operating-system metadata
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local credentials and editor settings
+.env
+.env.*
+.vscode/
+.idea/
+
+# Build caches and generated inspection logs
+__pycache__/
+*.pyc
+node_modules/
+*.inspect.ndjson
