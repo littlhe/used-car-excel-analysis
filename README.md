@@ -95,4 +95,4 @@ Retain the first occurrence of each identical eight-field record, preserve raw d
 
 The analysis uses the supplied CarDekho CSV. A public mirror is recorded in the workbook and [data notes](data/README.md). Dataset redistribution terms have not been independently verified; no open-source licence is asserted for the third-party data. See [NOTICE.md](NOTICE.md).
 
-Project documentation and packaging were prepared with AI assistance. The Excel formulas and row-level audit are available for review and learning.
+The Excel formulas and row-level audit are available for review and learning.
